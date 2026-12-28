@@ -52,3 +52,14 @@ button:hover { transform: translateY(-2px); }
 body.dark { background: #120d22; color: #eee9ff; }
 body.dark :is(.card, .row, .checkout, .chip:not(.on), input, select, .method.active) { background: #211a38; color: #eee9ff; border-color: #3b3060; }
 body.dark .note { color: #bbb; }
+
+.success { max-width: 460px; margin: 24px auto; padding: 32px; text-align: center; background: #fff; border-radius: 28px; box-shadow: 0 20px 50px #7c3aed33; animation: rise .5s ease; }
+.success h1 { margin-bottom: 4px; color: #7c3aed; }
+.tick { width: 88px; height: 88px; margin: auto; display: grid; place-items: center; border-radius: 50%; font-size: 44px; color: #fff; background: linear-gradient(135deg, #10b981, #059669); animation: pop .6s ease; }
+.success dl { margin: 24px 0; padding: 8px 16px; border: 2px dashed #ddd0fa; border-radius: 16px; }
+.success dl div { display: flex; justify-content: space-between; padding: 8px 0; }
+.success dd { margin: 0; font-weight: 700; }
+.cta { display: inline-block; padding: 12px 28px; border-radius: 999px; color: #fff; font-weight: 600; background: linear-gradient(90deg, #7c3aed, #db2777); }
+body.dark .success { background: #211a38; }
+@keyframes pop { 0% { transform: scale(0); } 70% { transform: scale(1.15); } }
+@keyframes rise { from { opacity: 0; transform: translateY(20px); } }
