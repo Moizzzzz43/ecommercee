@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f5f6f8; color: #1d2330; }
+a { color: inherit; text-decoration: none; }
+nav { display: flex; justify-content: space-between; padding: 16px 24px; background: #1f3a5f; color: #fff; }
+.brand { font-weight: 700; font-size: 1.2rem; }
+main { max-width: 1100px; margin: auto; padding: 24px; }
+input, select, button { padding: 10px; border: 1px solid #c9ced8; border-radius: 6px; font: inherit; }
+button { background: #1f3a5f; color: #fff; cursor: pointer; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.filters input { flex: 1; min-width: 200px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+.card { display: flex; flex-direction: column; justify-content: space-between; background: #fff; padding: 16px; border-radius: 10px; }
+.card img { width: 100%; height: 180px; object-fit: contain; }
+.details { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 16px; }
+.details img { width: 100%; max-width: 360px; }
+.details div { flex: 1; min-width: 260px; }
+.row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: #fff; padding: 12px; margin-bottom: 10px; border-radius: 8px; }
+.row img { width: 60px; }
+.checkout { display: grid; gap: 10px; max-width: 420px; }
+.error { color: #b3261e; }
+
+body { background: linear-gradient(160deg, #fdf6ff, #eef6ff); min-height: 100vh; }
+nav { position: sticky; top: 0; z-index: 2; background: linear-gradient(90deg, #4b1d95, #7c3aed, #db2777); box-shadow: 0 4px 18px #4b1d9540; }
+.hero { text-align: center; padding: 40px 20px; margin-bottom: 24px; border-radius: 24px; color: #fff; background: linear-gradient(120deg, #7c3aed, #db2777, #f59e0b); }
+.hero h1 { margin: 0 0 8px; font-size: clamp(1.6rem, 5vw, 2.6rem); }
+input, select { border-radius: 999px; background: #fff; }
+input:focus, select:focus { outline: 2px solid #7c3aed; }
+button { border: 0; border-radius: 999px; background: linear-gradient(90deg, #7c3aed, #db2777); font-weight: 600; transition: transform .2s; }
+button:hover { transform: translateY(-2px); }
+.card, .row, .checkout { border-radius: 20px; box-shadow: 0 8px 24px #4b1d9514; }
+.card { transition: transform .25s, box-shadow .25s; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 16px 32px #7c3aed33; }
+.checkout { background: #fff; padding: 20px; }
+.methods { display: grid; gap: 8px; }
+.method { display: flex; gap: 10px; align-items: center; padding: 12px; border: 2px solid #e6e0f5; border-radius: 14px; cursor: pointer; }
+.method.active { border-color: #7c3aed; background: #f5f0ff; }
+.note { margin: 0; font-size: .9rem; color: #555; }
+
+.actions { display: flex; align-items: center; gap: 16px; }
+.actions button { background: #ffffff30; padding: 8px 12px; }
+.badge { background: #fbbf24; color: #1d2330; border-radius: 999px; padding: 2px 9px; font-weight: 700; }
+.chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 14px; }
+.chip { background: #fff; color: #4b1d95; border: 1px solid #ddd0fa; white-space: nowrap; text-transform: capitalize; }
+.chip.on { background: #7c3aed; color: #fff; }
+.card { position: relative; }
+.card img { border-radius: 14px; background: #f5f0ff; }
+.heart { position: absolute; top: 22px; right: 22px; background: #fff; padding: 6px 9px; }
+.sale { position: absolute; top: 24px; left: 24px; background: #e11d48; color: #fff; padding: 3px 10px; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+.price { color: #7c3aed; font-size: 1.25rem; }
+.stars { float: right; color: #d97706; }
+.toast { position: fixed; bottom: 24px; right: 24px; max-width: 80vw; background: #059669; color: #fff; padding: 12px 18px; border-radius: 14px; box-shadow: 0 8px 24px #0004; z-index: 5; }
+body.dark { background: #120d22; color: #eee9ff; }
+body.dark :is(.card, .row, .checkout, .chip:not(.on), input, select, .method.active) { background: #211a38; color: #eee9ff; border-color: #3b3060; }
+body.dark .note { color: #bbb; }
