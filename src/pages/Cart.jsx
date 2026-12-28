@@ -18,14 +18,26 @@ export default function Cart() {
 
   const handleSubmit = e => {
     e.preventDefault()
-    setPlaced({ name: form.name, label: methods.find(m => m.id === method).label })
+    setPlaced({ name: form.name, label: methods.find(m => m.id === method).label, total, id: `SE-${Date.now().toString().slice(-6)}` })
     clearCart()
   }
 
   if (cart.length === 0) {
-    return placed
-      ? <p>Thank you, {placed.name}. Your demo order is placed with {placed.label}. No money was charged.</p>
-      : <p>Your cart is empty. <Link to="/">Browse products</Link></p>
+    return placed ? (
+      <section className="success">
+        <div className="tick">✓</div>
+        <h1>Order placed!</h1>
+        <p>Thank you, <b>{placed.name}</b>. This is a demo, so no money was charged.</p>
+        <dl>
+          <div><dt>Order number</dt><dd>{placed.id}</dd></div>
+          <div><dt>Payment</dt><dd>{placed.label}</dd></div>
+          <div><dt>Total</dt><dd>${placed.total.toFixed(2)}</dd></div>
+        </dl>
+        <Link to="/" className="cta">Continue shopping</Link>
+      </section>
+    ) : (
+      <p>Your cart is empty. <Link to="/">Browse products</Link></p>
+    )
   }
 
   return (
